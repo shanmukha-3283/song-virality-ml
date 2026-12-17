@@ -1,0 +1,13 @@
+pyproject.toml
+src/song_virality/__init__.py
+src/song_virality/data.py
+src/song_virality/evaluate.py
+src/song_virality/features.py
+src/song_virality/predict.py
+src/song_virality/train.py
+src/song_virality_ml.egg-info/PKG-INFO
+src/song_virality_ml.egg-info/SOURCES.txt
+src/song_virality_ml.egg-info/dependency_links.txt
+src/song_virality_ml.egg-info/requires.txt
+src/song_virality_ml.egg-info/top_level.txt
+tests/test_pipeline.py

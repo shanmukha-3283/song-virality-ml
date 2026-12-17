@@ -1,0 +1,20 @@
+{
+  "best_model": "LogisticRegression (Engineered)",
+  "input_features": [
+    "genre",
+    "release_year",
+    "duration_sec",
+    "danceability",
+    "energy",
+    "valence",
+    "tempo_bpm",
+    "acousticness",
+    "instrumentalness",
+    "speechiness",
+    "liveness",
+    "loudness_db"
+  ],
+  "test_roc_auc": 0.8082337210828068,
+  "test_f1": 0.6662721893491125,
+  "test_accuracy": 0.718
+}

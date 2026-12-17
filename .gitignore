@@ -1,0 +1,21 @@
+# Python / Environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Raw downloaded data (fetched reproducibly via kagglehub)
+data/
+
+# Local planning docs
+requirements.md
+task.md
+
+# OS / Editor
+.DS_Store
+*.swp
